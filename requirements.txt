@@ -1,0 +1,5 @@
+streamlit
+numpy
+pandas
+matplotlib
+psycopg2-binary
