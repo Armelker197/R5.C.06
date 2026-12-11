@@ -271,4 +271,5 @@ Les instructions complètes sont dans le `README.md` du dépôt : création de l
 
 | Membre | Rôle |
 |---|---|
-| [Nom] | [à compléter] |
+| Arwen JOBIT--BERNARD | [à compléter] |
+| Armel KERMANAC'H | [à compléter] |
