@@ -46,7 +46,6 @@ docker exec films-db psql -U postgres -d films -q -f /tmp/movies.sql -f /tmp/imp
 docker exec films-db psql -U postgres -d films -c "SELECT count(*) FROM movies.movies;"   # 26541
 ```
 
-- Les messages `WARNING: Ligne ignorée` sont normaux : ils viennent des triggers du schéma.
 - Si le port 5432 est déjà pris, utilisez `-p 5433:5432` et `port=5433` plus bas.
 - `movies.sql` supprime et recrée le schéma `movies`.
 - Les fois suivantes : `docker start films-db`.
