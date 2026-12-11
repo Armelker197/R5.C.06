@@ -31,7 +31,7 @@ Le rapport présente les données (section 2), la méthode (section 3), les rés
 
 ### 2.1 Source et contenu
 
-- **Source :** [à compléter : site, API ou jeu de données d'origine, date de récupération].
+- **Source :** [Jeu de données](https://www.kaggle.com/datasets/danielaijdkx/movie-metadata-genre-crew-color-tech-specs).
 - **Stockage :** base PostgreSQL (schéma `movies`), créée avec `movies.sql` et alimentée par `import.sql`.
 - **Contenu :** 26 541 films (de 1896 à 2027), 1 680 prix, 310 543 liens film-acteur, 490 genres et 22 401 liens film-prix, dont 9 200 victoires et 13 201 nominations.
 
