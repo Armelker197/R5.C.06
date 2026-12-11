@@ -1,7 +1,7 @@
 # Quels prix pour votre film ? Un modèle décisionnel sans Machine Learning
 
 **Mini-projet décisionnel – BUT – IUT de Lannion**
-Groupe : [prénoms et noms] · Date : [date] · Dépôt : [lien GitHub]
+Groupe : Arwen JB & Armel KERMANAC'H · Date : [date] · Dépôt : [GitHub](https://github.com/Armelker197/R5.C.06)
 
 ---
 
